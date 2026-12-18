@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/script.rpy", line 52: expected '=' not found.
+    define ink
+              ^
+
+Ren'Py Version: Ren'Py 8.6.2.26112614
+Fri Dec 18 10:21:27 2026
